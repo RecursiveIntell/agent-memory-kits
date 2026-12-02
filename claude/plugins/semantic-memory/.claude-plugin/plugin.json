@@ -1,6 +1,6 @@
 {
   "name": "semantic-memory",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Local-first semantic-memory integration with discovered tool profiles, governed capture, witnessed recall and native receipt boundaries.",
   "author": {
     "name": "Josh Stevenson",

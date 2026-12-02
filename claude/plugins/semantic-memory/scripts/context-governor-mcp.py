@@ -15,7 +15,7 @@ def store_dir() -> Path:
     return Path(
         os.environ.get(
             "CONTEXT_GOVERNOR_STORE",
-            str(Path.home() / ".hermes/context-governor"),
+            str(Path.home() / ".local/share/context-governor"),
         )
     ).expanduser()
 
