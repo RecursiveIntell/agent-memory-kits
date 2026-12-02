@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Local-first persistent semantic memory for Claude Code — plugin + language-agnostic codebase ingestion.",
-    "version": "0.8.1"
+    "version": "0.8.2"
   },
   "plugins": [
     {
       "name": "semantic-memory",
       "source": "./plugins/semantic-memory",
       "description": "Local-first memory with witnessed recall, governed capture and explicit native configuration. Runtime capabilities depend on the connected server.",
-      "version": "0.8.1"
+      "version": "0.8.2"
     }
   ]
 }

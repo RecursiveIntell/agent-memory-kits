@@ -1,6 +1,6 @@
 {
   "name": "semantic-memory",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Local-first semantic-memory integration with discovered tool profiles, governed capture, witnessed recall and native receipt boundaries.",
   "author": {
     "name": "Josh Stevenson",
@@ -16,5 +16,7 @@
     "knowledge-graph",
     "rag",
     "local-first"
-  ]
+  ],
+  "displayName": "RecursiveIntell Semantic Memory",
+  "icon": "./assets/icon.png"
 }
