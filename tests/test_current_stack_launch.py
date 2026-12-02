@@ -34,7 +34,7 @@ class CurrentStackLaunchTests(unittest.TestCase):
                 self.assertNotIn('--operator-authority-token-file', argv)
                 profile = argv[argv.index('--tool-profile') + 1]
                 self.assertEqual(profile, 'lean' if any(x in launcher.parts for x in ('shared','hermes')) else 'agent')
-                suffix = '/.hermes/semantic-memory.db' if 'claude' in launcher.parts else '/.local/share/semantic-memory'
+                suffix = '/.local/share/semantic-memory'
                 self.assertTrue(argv[1].endswith(suffix))
 
     def test_forwards_embedding_authority_codec_and_journal_configuration(self):

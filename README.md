@@ -381,7 +381,7 @@ These examples cover the kit's configured surface, not every upstream CLI option
 
 ```bash
 # Recommended: use a token file with restrictive permissions
-semantic-memory-mcp --memory-dir ~/.hermes/semantic-memory.db --operator-authority-token-file ~/.hermes/operator-authority.token
+semantic-memory-mcp --memory-dir ~/.local/share/semantic-memory --operator-authority-token-file ~/.local/share/semantic-memory-operator-authority.token
 ```
 
 Alternatively, the server accepts `OPERATOR_AUTHORITY_TOKEN` from its process environment. Configure that value through your host's secret manager before launch; environment handling varies by host, so do not assume it is inherently secure.

@@ -12,10 +12,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Reject tracked files over 5 MB
+        run: |
+          git ls-files -z | while IFS= read -r -d '' f; do
+            if [ -f "$f" ] && [ "$(stat -c%s "$f")" -gt 5000000 ]; then
+              echo "::error file=$f::tracked file exceeds the 5 MB listing limit"
+              exit 1
+            fi
+          done
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.14'
 
       - name: Validate kit package (no native runtime certification)
         run: ./scripts/validate-all-kits.sh --static

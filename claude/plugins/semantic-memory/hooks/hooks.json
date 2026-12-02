@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/memory-primer.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/memory-primer.sh",
             "timeout": 12,
             "statusMessage": "Priming semantic memory\u2026"
           }
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/memory-recall.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/memory-recall.sh",
             "timeout": 12,
             "statusMessage": "Recalling from semantic memory\u2026"
           }
@@ -31,7 +31,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/memory-capture-nudge.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/memory-capture-nudge.sh",
             "timeout": 5
           }
         ]
@@ -41,7 +41,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/context-governor-compact.py",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/context-governor-compact.py",
             "timeout": 30
           }
         ]
@@ -52,7 +52,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/memory-capture-nudge.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/memory-capture-nudge.sh",
             "timeout": 5
           }
         ]

@@ -74,10 +74,13 @@ must not be put directly on the command line.
 
 ### Store and transport upgrade boundaries
 
-- Shared and Codex server launcher defaults remain `~/.local/share/semantic-memory`.
-  Claude remains `~/.hermes/semantic-memory.db`. Existing Codex recall hooks use
-  the latter path; **set `SEMANTIC_MEMORY_DIR` consistently for both hooks and MCP**
-  before relying on shared recall. This update does not silently move or merge stores.
+- Shared, Codex, and Claude server launcher defaults are the standalone directory
+  `~/.local/share/semantic-memory`. Claude's former `~/.hermes/semantic-memory.db`
+  path is legacy. The live canonical store `~/.ares/semantic-memory.db` is owned by
+  the systemd service on 1738/1739; reach it through the authenticated MCP relay,
+  never by starting a second server on the same store. **Set `SEMANTIC_MEMORY_DIR`
+  consistently for hooks and MCP** before relying on shared recall; this update does
+  not silently move or merge stores.
 - Claude's machine-specific relay and fixed relay ports were removed. An old
   `SEMANTIC_MEMORY_RELAY_PORT` setting is rejected. Configure any existing upstream
   relay or Streamable HTTP transport explicitly; do not point a new local process
